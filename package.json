@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview --host",
     "lint": "eslint .",
-    "check": "pnpm lint && pnpm build"
+    "check": "pnpm lint && pnpm build",
+    "check:pricing": "node scripts/check-pricing.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
